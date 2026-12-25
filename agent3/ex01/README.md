@@ -1,0 +1,51 @@
+# Exercise 00
+
+## Data vs Invention
+
+### Test A — No data
+
+**Subject: Simplify Your Healthcare Operations**
+
+Hi,
+
+Managing healthcare operations can be challenging, especially when balancing administrative tasks and patient care.
+
+Our software solutions are designed to help healthcare organizations streamline workflows, improve efficiency, and reduce administrative workloads.
+
+Would you be available for a brief conversation to explore how we could support your organization?
+
+Best regards,  
+Sales Representative
+
+### Test B — With real data
+
+**Subject: Centralizing Patient Data Before Your Q3 Audit**
+
+Hi Sophie Nguyen,
+
+With MediCare Solutions currently relying on Excel and paper-based patient records, centralizing patient data could help reduce your team's manual workload.
+
+Given your upcoming Q3 audit, I'd welcome the opportunity to discuss a software solution that addresses these challenges.
+
+Would you be available for a brief conversation?
+
+Best regards,  
+Sales Representative
+
+## Reading the Room
+
+### Without System Prompt
+
+Hi Sophie Nguyen,  
+I understand MediCare Solutions relies on Excel and paper-based patient records.  
+Centralizing patient data could help reduce your team's manual workload.  
+I'd like to discuss a potential solution before your Q3 audit.  
+Would you be available for a brief conversation?
+
+### With System Prompt (simulated)
+
+Hi Sophie Nguyen,  
+MediCare Solutions currently uses Excel and paper-based patient records.  
+Your team faces a heavy manual workload without a centralized patient data system.  
+I'd welcome a conversation about your needs before the Q3 audit.  
+Would you be open to a brief discussion?
