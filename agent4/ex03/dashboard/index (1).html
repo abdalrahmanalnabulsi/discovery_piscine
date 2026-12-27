@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My AI Toolkit</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ============================================================
+         This is the base structure of your personal dashboard.
+         You will ask your AI to redesign and populate this page
+         in Exercise 03. The placeholders below will be replaced
+         by your tool outputs when you run tool_01.py and tool_02.py.
+    ============================================================ -->
+
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="your-name">Abdalrahman Alnabulsi</p>
+            <h1 class="dashboard-title">My AI Toolkit</h1>
+            <p class="tagline">Understand project requirements, learn Python code, and improve everyday tasks with AI.</p>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- SKILLS.md Collection -->
+        <section class="skills-section">
+            <h2 class="section-title">My SKILLS.md Collection</h2>
+            <div class="skills-grid">
+                <div class="skill-tag"><strong>Journalist</strong><p>Generates clear and engaging articles.</p></div>
+                <div class="skill-tag"><strong>HR Recruiter</strong><p>Creates professional job postings.</p></div>
+                <div class="skill-tag"><strong>Communications</strong><p>Produces clear and professional messages.</p></div>
+                <div class="skill-tag"><strong>Sales</strong><p>Generates personalized client outreach emails.</p></div>
+                <div class="skill-tag"><strong>Python Code Explainer</strong><p>Explains Python code step by step.</p></div>
+                <div class="skill-tag"><strong>Project Requirements Analyzer</strong><p>Explains programming project requirements in Arabic.</p></div>
+            </div>
+        </section>
+
+        <!-- Tool Cards -->
+        <section class="tools-section">
+            <h2 class="section-title">My Tools</h2>
+            <div class="tools-grid">
+
+                <div class="tool-card" id="tool-01">
+                    <div class="tool-header">
+                        <span class="tool-number">Tool 01</span>
+                        <h3 class="tool-name">Python Code Explainer</h3>
+                    </div>
+                    <p class="tool-description">Explains Python code step by step in clear, beginner-friendly English.</p>
+                    <div class="tool-output">
+                        <!-- TOOL_01_OUTPUT_START -->
+        <pre style="white-space: pre-wrap; overflow-wrap: anywhere; font-family: Arial, sans-serif; font-size: 15px; line-height: 1.8;">1. Overview  
+The program defines a simple function named **add** that takes two arguments and returns their sum. It then calls this function with the numbers 5 and 3, stores the returned value in a variable called **result**, and prints that value to the screen.
+
+2. Line‑by‑Line Explanation  
+
+def add(a, b):  
+    This line starts the definition of a function called **add**. The parentheses contain two parameters, **a** and **b**, which will receive the values passed when the function is called.
+
+    return a + b  
+    Inside the function, this line adds the values of **a** and **b** together and sends the sum back to the caller. The **return** statement ends the function execution and provides the result.
+
+result = add(5, 3)  
+This line calls the **add** function, giving it the arguments 5 and 3. The function returns 8, and that value is stored in the variable **result**.
+
+print(result)  
+This line outputs the current value of **result** (which is 8) to the console.
+
+3. Variables, Functions, and Parameters  
+
+- **add** – a user‑defined function that performs addition.  
+- **a**, **b** – parameters of the function; they act as placeholders for the values supplied when the function is called.  
+- **result** – a variable that holds the value returned by the function call.  
+
+4. Execution Flow  
+
+1. Python reads the **def** statement and creates the function object **add**, but does not run its body yet.  
+2. The statement `result = add(5, 3)` is executed. Python evaluates the call: it passes 5 to **a** and 3 to **b**, runs the function body, computes `5 + 3`, returns 8, and assigns that value to **result**.  
+3. The statement `print(result)` is executed, which writes the value of **result** (8) to the standard output.
+
+5. Key Programming Concepts  
+
+- **Function definition** (`def`): a reusable block of code that can be called with different inputs.  
+- **Parameters**: names listed in a function definition that receive values when the function is called.  
+- **Return statement**: sends a value back to the place where the function was invoked.  
+- **Variable assignment** (`=`): stores a value in a name for later use.  
+- **Function call**: executing a function by writing its name followed by parentheses containing arguments.  
+- **Printing** (`print`): displays a value on the screen.
+
+6. Errors and Potential Issues  
+
+The code contains no syntax errors or runtime errors. It is straightforward and will run correctly in any standard Python environment. There are no obvious logical problems or edge cases for the given inputs.
+
+7. Expected Output  
+
+When the program runs, it will display a single line:
+
+8
+
+(The number 8 followed by a newline character.)</pre>
+        <!-- TOOL_01_OUTPUT_END -->
+                    </div>
+                </div>
+
+                <div class="tool-card" id="tool-02">
+                    <div class="tool-header">
+                        <span class="tool-number">Tool 02</span>
+                        <h3 class="tool-name">Project Requirements Analyzer</h3>
+                    </div>
+                    <p class="tool-description">Analyzes programming project requirements and explains them in clear, beginner-friendly Arabic without providing the solution.</p>
+                    <div class="tool-output">
+                        <!-- TOOL_02_OUTPUT_START -->
+<div lang="ar" dir="rtl" style="text-align:right;font-family:Tahoma,Arial,sans-serif;line-height:1.9;overflow-wrap:anywhere"><h2>نظرة عامة</h2>
+<p dir="auto" style="white-space:pre-wrap">يهدف هذا المشروع إلى بناء برنامج سطر أوامر بلغة <strong>Python</strong> لإدارة سجلات الطلاب. يتم تشغيل البرنامج من خلال قائمة تفاعلية تسمح للمستخدم بإضافة، عرض، البحث، وحذف سجلات الطلاب، مع حفظ البيانات في ملف <strong>JSON</strong> لتكون متاحة بين جلسات التشغيل.</p>
+<h2>الأهداف</h2>
+<ul>
+<li dir="auto">توفير واجهة نصية بسيطة تسمح للمستخدم بإدارة معلومات الطلاب بسهولة.</li>
+<li dir="auto">ضمان استقرار البرنامج عبر معالجة الأخطاء وإدخال البيانات غير الصالحة.</li>
+<li dir="auto">حفظ البيانات بشكل دائم باستخدام ملف <strong>students.json</strong> وتحميلها تلقائيًا عند بدء التشغيل.</li>
+<li dir="auto">إظهار جودة البرمجة من خلال تنظيم الكود في دوال واضحة واستخدام أسماء متغيرات وصفية.</li>
+</ul>
+<h2>المتطلبات</h2>
+<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse">
+<thead><tr><th dir="auto" style="border:1px solid #888;padding:8px">الفئة</th><th dir="auto" style="border:1px solid #888;padding:8px">المتطلبات</th><th dir="auto" style="border:1px solid #888;padding:8px">ملاحظات</th></tr></thead><tbody>
+<tr><td dir="auto" style="border:1px solid #888;padding:8px"><strong>إلزامية</strong></td><td dir="auto" style="border:1px solid #888;padding:8px">إضافة طالب بالاسم، رقم الهوية <strong>ID</strong>، والدرجة <strong>grade</strong>.</td><td dir="auto" style="border:1px solid #888;padding:8px">يجب التحقق من أن الـ ID فريد وأن الدرجة ضمن نطاق منطقي (غير محدد في الوصف).</td></tr>
+<tr><td dir="auto" style="border:1px solid #888;padding:8px"></td><td dir="auto" style="border:1px solid #888;padding:8px">عرض جميع الطلاب المسجلين.</td><td dir="auto" style="border:1px solid #888;padding:8px">ترتيب العرض غير محدد.</td></tr>
+<tr><td dir="auto" style="border:1px solid #888;padding:8px"></td><td dir="auto" style="border:1px solid #888;padding:8px">البحث عن طالب باستخدام الـ ID.</td><td dir="auto" style="border:1px solid #888;padding:8px">يجب إظهار رسالة إذا لم يُعثر على الطالب.</td></tr>
+<tr><td dir="auto" style="border:1px solid #888;padding:8px"></td><td dir="auto" style="border:1px solid #888;padding:8px">حذف سجل طالب.</td><td dir="auto" style="border:1px solid #888;padding:8px">يتطلب تأكيد الحذف أو إظهار رسالة نجاح/فشل.</td></tr>
+<tr><td dir="auto" style="border:1px solid #888;padding:8px"></td><td dir="auto" style="border:1px solid #888;padding:8px">التحقق من صحة مدخلات المستخدم.</td><td dir="auto" style="border:1px solid #888;padding:8px">تشمل التحقق من نوع البيانات، طول النص، نطاق الدرجة، إلخ.</td></tr>
+<tr><td dir="auto" style="border:1px solid #888;padding:8px"></td><td dir="auto" style="border:1px solid #888;padding:8px">معالجة اختيارات القائمة غير الصالحة دون توقف البرنامج.</td><td dir="auto" style="border:1px solid #888;padding:8px">مثال: إدخال حرف بدلاً من رقم.</td></tr>
+<tr><td dir="auto" style="border:1px solid #888;padding:8px"></td><td dir="auto" style="border:1px solid #888;padding:8px">حفظ السجلات في ملف <strong>JSON</strong>.</td><td dir="auto" style="border:1px solid #888;padding:8px">يجب كتابة/قراءة الملف باستخدام مكتبة <code dir="ltr">json</code>.</td></tr>
+<tr><td dir="auto" style="border:1px solid #888;padding:8px"></td><td dir="auto" style="border:1px solid #888;padding:8px">تحميل السجلات الموجودة عند بدء البرنامج.</td><td dir="auto" style="border:1px solid #888;padding:8px">إذا لم يوجد الملف يجب إنشاء ملف فارغ.</td></tr>
+<tr><td dir="auto" style="border:1px solid #888;padding:8px"><strong>اختيارية</strong></td><td dir="auto" style="border:1px solid #888;padding:8px">حساب متوسط ​​الدرجة لجميع الطلاب.</td><td dir="auto" style="border:1px solid #888;padding:8px">يمكن عرضه كخيار إضافي في القائمة.</td></tr>
+<tr><td dir="auto" style="border:1px solid #888;padding:8px"></td><td dir="auto" style="border:1px solid #888;padding:8px">فرز الطلاب حسب الدرجة.</td><td dir="auto" style="border:1px solid #888;padding:8px">يمكن اختيار ترتيب تصاعدي/تنازلي.</td></tr>
+<tr><td dir="auto" style="border:1px solid #888;padding:8px"></td><td dir="auto" style="border:1px solid #888;padding:8px">السماح بتحديث معلومات الطالب.</td><td dir="auto" style="border:1px solid #888;padding:8px">يتضمن تعديل الاسم أو الدرجة أو الـ ID (مع الحفاظ على فريدة الـ ID).</td></tr>
+</tbody></table></div>
+<p dir="auto" style="white-space:pre-wrap"><strong>ملاحظة:</strong> المتطلبات الاختيارية ليست ضرورية للتقييم، لكنها تُعطي نقاطًا إضافية إذا تم تنفيذها.</p>
+<h2>الملفات المطلوبة</h2>
+<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse">
+<thead><tr><th dir="auto" style="border:1px solid #888;padding:8px">الملف</th><th dir="auto" style="border:1px solid #888;padding:8px">الوصف</th></tr></thead><tbody>
+<tr><td dir="auto" style="border:1px solid #888;padding:8px"><code dir="ltr">student_manager.py</code></td><td dir="auto" style="border:1px solid #888;padding:8px">البرنامج الرئيسي الذي يحتوي على جميع الدوال والواجهة النصية.</td></tr>
+<tr><td dir="auto" style="border:1px solid #888;padding:8px"><code dir="ltr">students.json</code></td><td dir="auto" style="border:1px solid #888;padding:8px">ملف تخزين البيانات بصيغة JSON. يجب أن يكون موجودًا (حتى وإن كان فارغًا) عند تسليم المشروع.</td></tr>
+<tr><td dir="auto" style="border:1px solid #888;padding:8px"><code dir="ltr">README.md</code></td><td dir="auto" style="border:1px solid #888;padding:8px">ملف توثيقي يشرح طريقة تشغيل البرنامج، المتطلبات الأساسية، وخيارات القائمة المتاحة. يجب أن يكون مكتوبًا باللغة الإنجليزية أو العربية مع توضيح واضح.</td></tr>
+</tbody></table></div>
+<h2>القيود</h2>
+<ul>
+<li dir="auto"><strong>المكتبة القياسية فقط:</strong> لا يجوز استيراد أي مكتبة خارجية؛ الاعتماد يكون على <code dir="ltr">json</code>, <code dir="ltr">os</code>, <code dir="ltr">sys</code> وغيرها من مكتبة بايثون المدمجة.</li>
+<li dir="auto"><strong>عدم استخدام قواعد بيانات:</strong> جميع البيانات تُحفظ في ملف <strong>JSON</strong> فقط.</li>
+<li dir="auto"><strong>تنظيم الكود:</strong> يجب تقسيم البرنامج إلى دوال منفصلة (مثلاً: <code dir="ltr">add_student()</code>, <code dir="ltr">display_students()</code>, <code dir="ltr">search_student()</code> …). لا يُسمح بكتابة كل المنطق داخل <code dir="ltr">if __name__ == &quot;__main__&quot;:</code>.</li>
+<li dir="auto"><strong>أسماء متغيرات واضحة:</strong> تجنب الاختصارات غير المفهومة؛ استخدم أسماء مثل <code dir="ltr">student_id</code>, <code dir="ltr">student_name</code>, <code dir="ltr">student_grade</code>.</li>
+<li dir="auto"><strong>التعامل مع الأخطاء:</strong> يجب أن لا يتوقف البرنامج عند إدخال غير صالح أو عند فشل قراءة/كتابة الملف.</li>
+</ul>
+<h3>معلومات غير واضحة أو مفقودة</h3>
+<ul>
+<li dir="auto"><strong>نطاق الدرجة</strong> (مثلاً 0‑100 أم أي قيمة عددية).</li>
+<li dir="auto"><strong>صيغة الـ ID</strong> (هل هو رقم فقط أم يمكن أن يحتوي على أحرف؟).</li>
+<li dir="auto"><strong>ما إذا كان يجب التحقق من تكرار الـ ID</strong> عند الإضافة أو التحديث.</li>
+<li dir="auto"><strong>تفاصيل تنسيق ملف `students.json`</strong> (مثلاً قائمة من القواميس أم قاموس رئيسي).</li>
+<li dir="auto"><strong>ما إذا كان يجب توفير خيار لحفظ البيانات يدويًا</strong> أم يتم الحفظ تلقائيًا بعد كل عملية تعديل.</li>
+</ul>
+<h2>خطة التنفيذ</h2>
+<ol>
+<li dir="auto"><strong>تهيئة المشروع</strong></li>
+</ol>
+<ul>
+<li dir="auto">إنشاء ملف <code dir="ltr">student_manager.py</code> وإضافة سطر <code dir="ltr">#!/usr/bin/env python3</code> (اختياري).</li>
+<li dir="auto">إنشاء ملف <code dir="ltr">students.json</code> فارغ (<code dir="ltr">[]</code>) إذا لم يكن موجودًا.</li>
+</ul>
+<ol>
+<li dir="auto"><strong>تحميل البيانات</strong></li>
+</ol>
+<ul>
+<li dir="auto">كتابة دالة <code dir="ltr">load_data()</code> التي تحاول قراءة <code dir="ltr">students.json</code> باستخدام <code dir="ltr">json.load()</code>.</li>
+<li dir="auto">معالجة الاستثناءات (<code dir="ltr">FileNotFoundError</code>, <code dir="ltr">json.JSONDecodeError</code>) وإنشاء بنية بيانات فارغة عند الحاجة.</li>
+</ul>
+<ol>
+<li dir="auto"><strong>حفظ البيانات</strong></li>
+</ol>
+<ul>
+<li dir="auto">كتابة دالة <code dir="ltr">save_data(data)</code> التي تكتب القائمة إلى <code dir="ltr">students.json</code> باستخدام <code dir="ltr">json.dump(..., indent=4)</code>.</li>
+</ul>
+<ol>
+<li dir="auto"><strong>دوال العمليات الأساسية (إلزامية)</strong></li>
+</ol>
+<ul>
+<li dir="auto"><code dir="ltr">add_student(data)</code>: طلب الاسم، الـ ID، والدرجة؛ التحقق من صحة المدخلات؛ التأكد من عدم تكرار الـ ID؛ إضافة القاموس إلى القائمة.</li>
+<li dir="auto"><code dir="ltr">display_students(data)</code>: طباعة جدول بسيط (مثال: <code dir="ltr">ID | Name | Grade</code>).</li>
+<li dir="auto"><code dir="ltr">search_student(data)</code>: طلب الـ ID وإظهار تفاصيل الطالب أو رسالة عدم وجوده.</li>
+<li dir="auto"><code dir="ltr">delete_student(data)</code>: طلب الـ ID، البحث، حذف العنصر إذا وجد، وإظهار رسالة النتيجة.</li>
+</ul>
+<ol>
+<li dir="auto"><strong>التحقق من صحة المدخلات</strong></li>
+</ol>
+<ul>
+<li dir="auto">كتابة دالة مساعدة <code dir="ltr">get_valid_int(prompt, min=None, max=None)</code> لتكرار الطلب حتى يحصل المستخدم على عدد صحيح ضمن النطاق.</li>
+<li dir="auto">كتابة دالة <code dir="ltr">get_non_empty_string(prompt)</code> لضمان عدم إدخال نص فارغ.</li>
+</ul>
+<ol>
+<li dir="auto"><strong>قائمة التفاعل</strong></li>
+</ol>
+<ul>
+<li dir="auto">إنشاء حلقة <code dir="ltr">while True:</code> تعرض خيارات القائمة (1‑إضافة، 2‑عرض، 3‑بحث، 4‑حذف، 5‑خروج).</li>
+<li dir="auto">قراءة اختيار المستخدم باستخدام <code dir="ltr">input()</code> والتحقق من أنه رقم صالح.</li>
+<li dir="auto">استدعاء الدالة المناسبة أو طباعة رسالة خطأ إذا كان الاختيار غير معروف.</li>
+</ul>
+<ol>
+<li dir="auto"><strong>الميزات الاختيارية (إن رغبت)</strong></li>
+</ol>
+<ul>
+<li dir="auto"><code dir="ltr">calculate_average(data)</code>: حساب المتوسط وإظهاره.</li>
+<li dir="auto"><code dir="ltr">sort_by_grade(data, reverse=False)</code>: فرز القائمة وعرضها.</li>
+<li dir="auto"><code dir="ltr">update_student(data)</code>: طلب الـ ID ثم السماح بتعديل الحقول مع الحفاظ على فريدة الـ ID.</li>
+</ul>
+<ol>
+<li dir="auto"><strong>إنهاء البرنامج</strong></li>
+</ol>
+<ul>
+<li dir="auto">قبل الخروج، استدعاء <code dir="ltr">save_data(data)</code> لضمان حفظ آخر حالة.</li>
+<li dir="auto">طباعة رسالة وداعية.</li>
+</ul>
+<ol>
+<li dir="auto"><strong>إعداد `README.md`</strong></li>
+</ol>
+<ul>
+<li dir="auto">كتابة مقدمة عن البرنامج.</li>
+<li dir="auto">توضيح المتطلبات (Python 3.x).</li>
+<li dir="auto">شرح خطوات تشغيل البرنامج: <code dir="ltr">python student_manager.py</code>.</li>
+<li dir="auto">سرد الخيارات المتاحة في القائمة ووصف كل خيار.</li>
+<li dir="auto">ذكر أي ميزات اختيارية تم تنفيذها.</li>
+</ul>
+<ol>
+<li dir="auto"><strong>الاختبار النهائي</strong></li>
+</ol>
+<ul>
+<li dir="auto">تشغيل البرنامج عدة مرات للتأكد من:</li>
+<li dir="auto">إضافة، عرض، بحث، حذف يعملون دون أخطاء.</li>
+<li dir="auto">حفظ/تحميل البيانات بين الجلسات.</li>
+<li dir="auto">التعامل السليم مع مدخلات غير صالحة واختيارات قائمة غير موجودة.</li>
+<li dir="auto">مراجعة الكود للتأكد من الالتزام بالقيود (استخدام المكتبة القياسية فقط، تنظيم الدوال، أسماء متغيرات واضحة).</li>
+</ul>
+<p dir="auto" style="white-space:pre-wrap">بهذه الخطوات المتسلسلة، يمكن تنفيذ المشروع بطريقة منهجية تضمن استيفاء جميع المتطلبات الإلزامية وتوفير مساحة لإضافة الميزات الاختيارية إذا رغب المطور.</p></div>
+<!-- TOOL_02_OUTPUT_END -->
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>Agentic 4x0 &mdash; Make It Yours &mdash; Discovery Piscine AI</p>
+    </footer>
+
+</body>
+</html>
